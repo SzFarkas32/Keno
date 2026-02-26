@@ -1,0 +1,14 @@
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\bin\Debug\net6.0\KENO.exe
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\bin\Debug\net6.0\KENO.deps.json
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\bin\Debug\net6.0\KENO.runtimeconfig.json
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\bin\Debug\net6.0\KENO.dll
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\bin\Debug\net6.0\KENO.pdb
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\KENO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\KENO.AssemblyInfoInputs.cache
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\KENO.AssemblyInfo.cs
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\KENO.csproj.CoreCompileInputs.cache
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\KENO.dll
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\refint\KENO.dll
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\KENO.pdb
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\KENO.genruntimeconfig.cache
+C:\Users\szabo-kiraly.farkas\Downloads\files\KENO\KENO\obj\Debug\net6.0\ref\KENO.dll
